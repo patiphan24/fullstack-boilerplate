@@ -9,7 +9,7 @@ cd fullstack-boilerplate
 docker compose up --build
 ```
 
-Then open **http://localhost:3000** in your browser.
+Then open **http://localhost:3001** in your browser.
 
 ## Project Structure
 
@@ -39,9 +39,9 @@ fullstack-boilerplate/
 
 | Service  | URL                        |
 |----------|----------------------------|
-| Frontend | http://localhost:3000      |
+| Frontend | http://localhost:3001      |
 | Backend  | http://localhost:4000      |
-| Postgres | localhost:5432 (internal)  |
+| Postgres | localhost:5433             |
 
 ## API
 
@@ -53,7 +53,7 @@ fullstack-boilerplate/
 ## How the request flow works
 
 ```
-Browser → Next.js (3000) → rewrite → backend (4000) → PostgreSQL (5432)
+Browser → Next.js (3001) → rewrite → backend (4000) → PostgreSQL (5433)
 ```
 
 The `next.config.js` rewrites `/api/*` to the backend container, so the
